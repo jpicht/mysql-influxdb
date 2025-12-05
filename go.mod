@@ -11,7 +11,7 @@ require (
 	github.com/influxdata/influxdb v1.7.8
 	github.com/jmoiron/sqlx v1.2.0
 	github.com/pkg/errors v0.8.1
-	github.com/sirupsen/logrus v1.4.2
+	github.com/sirupsen/logrus v1.8.3
 	github.com/urfave/cli v1.22.1
 	google.golang.org/appengine v1.6.2 // indirect
 )
